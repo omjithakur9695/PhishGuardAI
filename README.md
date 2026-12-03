@@ -58,7 +58,7 @@ python test_platform.py
 python app.py
 ```
 
-Open your browser at: **`http://127.0.0.1:5000`**
+Open your browser at: **`https://phishguard-ai-production-a5ff0014.up.railway.app/?utm_source=chatgpt.com`**
 
 ---
 
